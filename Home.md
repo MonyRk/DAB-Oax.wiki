@@ -1,5 +1,5 @@
 # Wiki DABbot!
-## Aplicación Web para la busqueda de informacion y reportes ciudadanos de la ciudad de Oaxaca.
+## Aplicación Web para la busqueda de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
 
@@ -10,4 +10,4 @@ Integrantes del Equipo:
 * Hernández Ramos Fernando
 * Hernández Vásquez Rogelio
 * Espina Vásquez Mónica
-* Sánchez Hernández Christian Geovanni
+* Sánchez Hernández Christian Geovanny
