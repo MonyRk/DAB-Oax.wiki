@@ -1,0 +1,6 @@
+* [El Imparcial](http://imparcialoaxaca.mx/opinion/239876/la-movilizacion-perpetua/)
+* [Accidentes de Transito](http://imparcialoaxaca.mx/policiaca/245155/peatones-principales-victimas-de-accidentes-de-transito-en-oaxaca/)
+* [Estadisticas Twitter](https://www.iebschool.com/blog/estadisticas-usuarios-twitter-como-son-redes-sociales/)
+* [Redes Sociales](https://josefacchin.com/lista-redes-sociales-mas-importantes-del-planeta/)
+* [Bots](https://www.revistagq.com/noticias/tecnologia/articulos/que-son-exactamente-los-bots-y-como-funcionan/25633)
+* [Bots Facebook](https://robertogamboa.com/bots-de-facebook/)
