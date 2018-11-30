@@ -1,5 +1,5 @@
-# Wiki DABbot!
-## Aplicación Web para la busqueda de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
+# Wiki DAB Oax!
+## Aplicación Móvil para la notificación de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
 
