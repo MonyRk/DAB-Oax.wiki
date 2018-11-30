@@ -1,4 +1,4 @@
-# Wiki DABOax!
+# Wiki DAB Oax!
 ## Prototipo de aplicación móvil en android para la notificación y seguimiento de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
