@@ -1,5 +1,5 @@
 # Wiki DABOax!
-## Aplicación Móvil para la notificación de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
+## Prototipo de aplicación móvil en android para la notificación y seguimiento de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
 
