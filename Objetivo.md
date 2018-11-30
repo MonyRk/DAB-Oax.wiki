@@ -1,0 +1,1 @@
+Crear un prototipo de aplicación móvil que notifique, y lleve el seguimiento de los accidentes, bloqueos y reportes ciudadanos en la ciudad de Oaxaca.
