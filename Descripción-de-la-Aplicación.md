@@ -1,4 +1,4 @@
-**DAB Oax** es una aplicación móvil con la que se buscará información sobre los accidentes y bloqueos en la ciudad de Oaxaca para que los usuarios tengan notificacion de algún accidente o bloqueo cercano que pueda interrumpir su camino
+**DAB Oax** es una aplicación móvil con la que se buscará información sobre los accidentes y bloqueos en la ciudad de Oaxaca para que los usuarios tengan notificacion de algún accidente o bloqueo cercano que pueda interrumpir su camino.
 
 Esta aplicación web es dirigida especialmente a la población de 25 a 35 años (segun las estadisticas de Twitter en 2016) que es la que interactúa más con la plataforma de Twitter en la que se publican más reportes y denuncias ciudanas,  buscara información en cuentas de dicha plataforma dedicadas a noticias y también de los ciudadanos que publiquen este tipo de reportes en esta plataforma, buscara palabras clave y mostrara los twits en una cronologia en tiempo real y los reportes mostraran la ubicación, depencias a las cual se puede dirigir y podra enviar fotografias del hecho ocurrido.
 
