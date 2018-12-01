@@ -5,3 +5,5 @@
 * [Bots](https://www.revistagq.com/noticias/tecnologia/articulos/que-son-exactamente-los-bots-y-como-funcionan/25633)
 * [Bots Facebook](https://robertogamboa.com/bots-de-facebook/)
 * [Desarrollo web](www.desarrolloweb.com)
+* [OAXACA PREGUNTÓN (tecnología, turismo, vialidad, etc)](https://www.facebook.com/groups/OAXACAPREGUNTON/)
+* [Bloqueos y Noticias de Oaxaca](https://www.facebook.com/groups/815812648474400/)
