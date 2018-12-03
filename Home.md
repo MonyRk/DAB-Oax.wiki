@@ -1,5 +1,5 @@
 # Wiki DAB Oax!
-## Aplicación móvil para la notificación y seguimiento de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
+## Prototipo de aplicación móvil para la notificación y seguimiento de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
 
@@ -9,5 +9,5 @@ Integrantes del Equipo:
 * Garcia Garcia Guillermo Ricardo
 * Hernández Ramos Fernando
 * Hernández Vásquez Rogelio
-* Espina Vásquez Mónica
+* Espina Vásquez Mónica 
 * Sánchez Hernández Christian Geovanny
