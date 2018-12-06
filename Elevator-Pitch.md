@@ -1,5 +1,5 @@
 
-# Primero Borrador 
+## Primer Borrador 
 
 Hola, nosotros somos el equipo de DAB Oax y somos estudiantes del Instituto Tecnológico de Oaxaca,crearemos la primera aplicación movil que da a conocer el reporte de los accidentes, bloqueos y reportes suceden en la ciudad de Oaxaca y sus alrededores.
 
