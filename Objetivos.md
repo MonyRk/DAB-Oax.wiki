@@ -1,5 +1,5 @@
 ## General
-Desarrollar un prototipo de aplicación móvil en Android para la notificación y seguimiento de accidentes y bloqueos en la ciudad de Oaxaca mediante la red social Twitter
+Desarrollar un prototipo de aplicación móvil en Android para la notificación de accidentes y bloqueos en la ciudad de Oaxaca mediante la red social Twitter
 
 ## Específicos
 * Diseñar una interfaz para la aplicación móvil.
