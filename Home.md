@@ -1,5 +1,5 @@
 # Wiki DAB Oax!
-## Prototipo de aplicación móvil para la notificación y seguimiento de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
+## Prototipo de aplicación móvil para la notificación de accidentes, bloqueos y denuncias ciudadanas de la ciudad de Oaxaca.
 
 
 
